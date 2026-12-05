@@ -19,6 +19,21 @@ secrets/
 *.sqlite3
 data/
 данные/
+data/fx.db
+logs/ 
+reports/
+.env
+data/
+logs/
+*.db
+*.db.bak
+*.sqlite
+*.duckdb
+*.csv
+*.log
+.venv/
+__pycache__/
+.pytest_cache/
 
 # ============================================================
 # Python
